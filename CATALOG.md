@@ -975,11 +975,17 @@ Applied to the working tree on 2026-12-31:
 - S8: root `LICENSE` added (MIT, 2026 apesagents contributors);
   upstream imports carry their bundled upstream licences.
 
-Rescan status: the maintainer ran `git ls-files | grep …` on
-2026-12-31 with no output. Remaining history scans are still
-pending the maintainer before any flip. The fresh public history
-has not yet been created and this repository has not yet been
-flipped to public.
+Rescan status: fresh-history checks on 2026-12-31 confirmed the
+public history is a new root commit (`ff60b9c`) built from the
+scrubbed tree excluding the private planning document. On that
+branch, `git log --oneline` showed only the root commit, and
+`git ls-tree -r --name-only HEAD` matched only `LICENSE` under the
+exclusion pattern (planning document, local-only trees, credential
+files), confirming none are in the published tree. The superseded
+private history is retained locally — its branch plus a bundle
+stored outside the repo — and is not published, so scans of that
+superseded history are not part of this gate. The maintainer flips
+visibility from private to public himself after pushing.
 
 ## Archived local material (not in git, by design)
 
