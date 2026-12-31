@@ -1,0 +1,9 @@
+# Teaching & learning workspace profile (shareable, project-only).
+# Install with: python3 tools/sync.py profiles/teaching.txt <workspace>/.opencode
+agent:researcher
+agent:librarian
+agent:developer
+skill:teach
+skill:grilling
+skill:domain-modeling
+skill:source-driven-development

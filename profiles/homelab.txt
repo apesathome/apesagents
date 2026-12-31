@@ -1,0 +1,22 @@
+# Homelab ops + howto docs project profile (shareable, project-only).
+# Install with: python3 tools/sync.py profiles/homelab.txt <project>/.opencode
+# (dry-run by default; --apply installs with backups + manifest).
+# Private-only agents are deliberately not listed: they live only in the maintainer's global config.
+agent:head-architect
+agent:architect
+agent:developer
+agent:reviewer
+agent:researcher
+agent:security-reviewer
+agent:librarian
+agent:howto-writer
+skill:plan-md
+skill:final-audit
+skill:legacy-upgrade
+skill:context-hygiene
+skill:documentation-and-adrs
+skill:source-driven-development
+skill:security-and-hardening
+skill:domain-modeling
+skill:grilling
+skill:grill-with-docs

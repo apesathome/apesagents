@@ -1,0 +1,19 @@
+# Generic software development project profile (shareable, project-only).
+# Install with: python3 tools/sync.py profiles/software.txt <project>/.opencode
+agent:head-architect
+agent:architect
+agent:developer
+agent:reviewer
+agent:researcher
+agent:security-reviewer
+agent:librarian
+skill:plan-md
+skill:final-audit
+skill:legacy-upgrade
+skill:context-hygiene
+skill:test-driven-development
+skill:code-review-and-quality
+skill:security-and-hardening
+skill:source-driven-development
+skill:domain-modeling
+skill:improve-codebase-architecture

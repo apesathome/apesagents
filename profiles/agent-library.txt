@@ -1,0 +1,19 @@
+# Agent/skill curation project profile (shareable, project-only).
+# For this library and forks of it: evaluating, adapting, gating.
+# Install with: python3 tools/sync.py profiles/agent-library.txt <project>/.opencode
+agent:head-architect
+agent:architect
+agent:developer
+agent:reviewer
+agent:researcher
+agent:security-reviewer
+agent:librarian
+skill:plan-md
+skill:final-audit
+skill:context-hygiene
+skill:code-review-and-quality
+skill:security-and-hardening
+skill:test-driven-development
+skill:source-driven-development
+skill:documentation-and-adrs
+skill:grilling

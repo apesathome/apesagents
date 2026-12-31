@@ -1,0 +1,11 @@
+upstream/
+archive/
+__pycache__/
+*.bak-*
+*install-manifest*
+.opencode/
+.env
+.env.*
+*.pem
+*.key
+.config-library-manifest
